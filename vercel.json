@@ -1,0 +1,2 @@
+{ "framework": "vite", "buildCommand": "npm run build", "outputDirectory": "dist",
+  "headers": [ { "source": "/assets/camera/(.*)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=86400" } ] } ] }
